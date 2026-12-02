@@ -1,0 +1,92 @@
+/* Based on the Jon Barron template (https://jonbarron.info/) */
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  margin: 0;
+}
+
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+heading {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+}
+
+papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+name {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+}
+
+/* one-line summary under a paper title (Yijia Weng style) */
+.project-outline {
+  color: #555555;
+  font-style: italic;
+  margin: 3px 0 6px 0;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 170px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.zoomable-media {
+  cursor: zoom-in;
+}
+
+/* click-to-enlarge overlay */
+.media-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.85);
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-out;
+}
+
+.media-modal.open {
+  display: flex;
+}
+
+.media-modal img,
+.media-modal video {
+  max-width: 92vw;
+  max-height: 92vh;
+  background: #ffffff;
+}
